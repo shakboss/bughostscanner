@@ -36,7 +36,7 @@ Find hosts on CDNs that your ISP allows without internet quota. Scans for HTTP 2
 ### Option 1: Install from source (recommended)
 
 ```bash
-git clone https://github.com/shakboss/bugscanner
+git clone https://github.com/shakboss/bughostscanner
 cd bugscanner
 pip install -r requirements.txt
 ```
