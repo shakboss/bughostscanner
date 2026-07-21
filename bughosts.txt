@@ -1,0 +1,257 @@
+# Bug Host Domains - Well Known Sites with CDN/ISP Bypass Potential
+# These domains are commonly hosted on CDNs and may work as bug hosts
+# through subdomains for free internet access via tunneling apps
+#
+# Usage: py -m bugscanner bughosts.txt --mode subdomain --output subs.txt
+# Then:  py -m bugscanner subs.txt --non302 --validate-200 --tunnel-ports
+#
+# Last updated: 2025
+
+# === Social Media (Facebook/Meta) ===
+facebook.com
+fb.com
+instagram.com
+whatsapp.com
+messenger.com
+fbcdn.net
+fbwww.com
+
+# === Google ===
+google.com
+googleapis.com
+gstatic.com
+google.co.in
+google.co.id
+google.com.br
+google.com.ng
+youtube.com
+ytimg.com
+ggpht.com
+googlevideo.com
+blogspot.com
+blogger.com
+googleusercontent.com
+googlesyndication.com
+googletagmanager.com
+android.com
+firebase.com
+firebaseio.com
+
+# === Cloud/CDN Providers (commonly zero-rated) ===
+cloudflare.com
+akamai.com
+akamaized.net
+akamaihd.net
+akamaiedge.net
+cloudfront.net
+fastly.net
+fastly.com
+vercel.app
+netlify.app
+azureedge.net
+azure.com
+amazonaws.com
+s3.amazonaws.com
+cloudflare-dns.com
+
+# === Microsoft ===
+microsoft.com
+live.com
+outlook.com
+office365.com
+office.com
+onedrive.com
+msn.com
+bing.com
+azure.com
+windows.com
+windowsupdate.com
+microsoftonline.com
+sharepoint.com
+skype.com
+teams.microsoft.com
+
+# === Apple ===
+apple.com
+icloud.com
+mzstatic.com
+cdn-apple.com
+apple-cloudkit.com
+apple-mapkit.com
+
+# === Amazon ===
+amazon.com
+amazonaws.com
+cloudfront.net
+ssl-images-amazon.com
+images-amazon.com
+media-amazon.com
+kindle.com
+primevideo.com
+twitch.tv
+twitchcdn.net
+
+# === TikTok/ByteDance ===
+tiktok.com
+tiktokcdn.com
+byteoversea.com
+bytecdn.cn
+bytedance.com
+bytedns.net
+musical.ly
+
+# === Twitter/X ===
+twitter.com
+x.com
+twimg.com
+t.co
+twitter.community
+
+# === LinkedIn ===
+linkedin.com
+licdn.com
+linkedin.com.edgesuite.net
+
+# === Streaming/Entertainment ===
+netflix.com
+nflxvideo.net
+nflximg.net
+nflxso.net
+spotify.com
+scdn.co
+spotifycdn.com
+soundcloud.com
+hulu.com
+disneyplus.com
+hbomax.com
+primevideo.com
+
+# === Gaming ===
+steam.com
+steamcontent.com
+steampowered.com
+steamcommunity.com
+epicgames.com
+discord.com
+discord.gg
+discordapp.com
+riotgames.com
+
+# === Messaging ===
+telegram.org
+t.me
+whatsapp.com
+whatsapp.net
+signal.org
+viber.com
+line.me
+wechat.com
+qq.com
+
+# === News/Media ===
+bbc.com
+bbc.co.uk
+cnn.com
+reuters.com
+nytimes.com
+washingtonpost.com
+theguardian.com
+aljazeera.com
+bloomberg.com
+forbes.com
+techcrunch.com
+wired.com
+theverge.com
+
+# === E-Commerce ===
+ebay.com
+ebaystatic.com
+aliexpress.com
+alibaba.com
+shopee.com
+lazada.com
+flipkart.com
+myntra.com
+olx.com
+mercadolibre.com
+
+# === Education ===
+coursera.org
+udemy.com
+edx.org
+khanacademy.org
+wikipedia.org
+wikimedia.org
+duolingo.com
+
+# === Tech/Dev Platforms ===
+github.com
+github.io
+githubusercontent.com
+stackoverflow.com
+stackexchange.com
+gitlab.com
+bitbucket.org
+npmjs.com
+docker.com
+docker.io
+heroku.com
+herokuapp.com
+digitalocean.com
+firebase.google.com
+
+# === Payment/Finance ===
+paypal.com
+stripe.com
+visa.com
+mastercard.com
+wise.com
+remitly.com
+xoom.com
+
+# === Common CDN-Hosted Sites ===
+wordpress.com
+wp.com
+squarespace.com
+wix.com
+shopify.com
+shopifycdn.com
+bigcommerce.com
+godaddy.com
+
+# === Regional/ISP Commonly Zero-Rated ===
+jio.com
+jio.cloud
+airtel.in
+vodafone.in
+vi.in
+bsnl.co.in
+telkomsel.com
+indosatooredoo.com
+xl.co.id
+smartfren.com
+globe.com.ph
+smart.com.ph
+sun.com
+digi.com.my
+maxis.com.my
+celcom.com.my
+mtn.com
+safaricom.co.ke
+airtel.africa
+9mobile.com.ng
+
+# === CDN Edge/Cache Domains ===
+edgekey.net
+edgesuite.net
+akadns.net
+ahrq.net
+cloudfront.net
+fastly.net
+azurefd.net
+azureedge.net
+hwcdn.net
+cdn77.org
+stackpathcdn.com
+incapsula.com
+impervadns.com
